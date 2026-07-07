@@ -25,11 +25,15 @@
 
 [Script1](https://github.com/expgt/net-fops-hw-12-4/blob/main/scripts_12_4.sql)
 
+---
+
 ### Задание 2
 
 ![Task2](https://github.com/expgt/net-fops-hw-12-4/blob/main/2.png)
 
 [Script2](https://github.com/expgt/net-fops-hw-12-4/blob/main/scripts_12_4.sql)
+
+---
 
 ### Задание 3
 
@@ -37,6 +41,7 @@
 
 [Script3](https://github.com/expgt/net-fops-hw-12-4/blob/main/scripts_12_4.sql)
 
+---
 
 ## Дополнительные задания (со звёздочкой*)
 Эти задания дополнительные, то есть не обязательные к выполнению, и никак не повлияют на получение вами зачёта по этому домашнему заданию. Вы можете их выполнить, если хотите глубже шире разобраться в материале.
@@ -46,6 +51,8 @@
 ![Task4](https://github.com/expgt/net-fops-hw-12-4/blob/main/4.png)
 
 [Script4](https://github.com/expgt/net-fops-hw-12-4/blob/main/scripts_12_4.sql)
+
+---
 
 ### Задание 5*
 
